@@ -54,7 +54,7 @@ dev = [
     "ruff>=0.16,<0.17",
 ]
 observability = [
-    "arize-phoenix-otel==0.17.1",
+    "arize-phoenix-otel==0.17.3",
     "opentelemetry-instrumentation-fastapi>=0.49b0,<1",
     "opentelemetry-instrumentation-httpx>=0.49b0,<1",
 ]
